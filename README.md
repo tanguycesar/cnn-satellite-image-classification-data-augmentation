@@ -1,9 +1,4 @@
 # Classification d'images satellites (Industrial vs Residential) avec Data Augmentation
-
-**Auteur** : Tanguy CESAR
-**Cadre** : Master TRIED (CNAM), 2025-2026
-**Domaine** : Deep Learning, Computer Vision, CNN
-
 ---
 
 ## Objectif
